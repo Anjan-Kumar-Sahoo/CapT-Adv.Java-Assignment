@@ -1,0 +1,155 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/
+mvnw
+mvnw.cmd
+.flattened-pom.xml
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test reports
+surefire-reports/
+
+# Tomcat & Server
+Servers/
+TomcatServer/
+**/apache-tomcat-*/
+logs/
+temp/
+work/
+.tomcat/
+
+# Server configuration (optional - uncomment if needed)
+# **/server.xml
+# **/tomcat-users.xml
+
+# Generated sources
+**/generated-sources/
+**/generated-test-sources/
+**/maven-status/
+**/maven-archiver/
+
+# Build artifacts
+**/m2e-wtp/
+*.deployed
+
+# Backup and temporary files
+*~
+*.bak
+*.swp
+*.swo
+*.tmp
+*.orig
+
+# IDE files
+*.iml~
+.apt_generated
+.apt_generated_tests
+.springBeans
+.sts4-cache
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Lock files
+*.lock
+package-lock.json
+
+# Cache directories
+.cache/
+*.cache
+
+# Log files
+*.log.*
+logs/
+*.out
+
+# Jetty server files
+**/jetty-web.xml
+
+# FreeMarker templates (if not used)
+# **/ftl/
+
+# PID files
+*.pid
+*.seed
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Miscellaneous
+*.gz
+*.zip
+*.rar
+*.7z
+node_modules/
+
+# Spring Boot
+HELP.md
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+build/
+.nb-gradle/
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+spring-boot-devtools.properties
+.spring-boot-devtools.properties
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+.attach_pid*
+derby.log
+replay_pid*
